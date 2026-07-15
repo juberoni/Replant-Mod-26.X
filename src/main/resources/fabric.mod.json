@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "replant-mod",
+	"version": "${version}",
+	"name": "Replant Mod",
+	"description": "Allows you to right click crops with a hoe! :3",
+	"authors": [
+		"Jube :3"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/replant-mod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.jube.replantmod.ReplantMod"
+		],
+		"fabric-datagen": [
+			"net.jube.replantmod.ReplantModDataGenerator"
+		]
+	},
+	"mixins": [
+		"replant-mod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
